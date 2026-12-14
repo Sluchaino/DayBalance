@@ -1,0 +1,25 @@
+{
+  "project": "DayBalance",
+  "profiles": {
+    "quick": [
+      "focus"
+    ],
+    "normal": [
+      "unit"
+    ],
+    "android": [
+      "unit"
+    ],
+    "full": [
+      "unit",
+      "lintAndroid"
+    ],
+    "release": [
+      "unit",
+      "lintAndroid"
+    ],
+    "ci": [
+      "unit"
+    ]
+  }
+}
